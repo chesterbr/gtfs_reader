@@ -49,7 +49,7 @@ Gem::Specification.new do |s|
     s.specification_version = 4
 
     if Gem::Version.new(Gem::VERSION) >= Gem::Version.new('1.2.0') then
-      s.add_runtime_dependency(%q<activesupport>.freeze, [">= 5.0", "< 7.0"])
+      s.add_runtime_dependency(%q<activesupport>.freeze, [">= 5.0", "< 8.0"])
       s.add_runtime_dependency(%q<colorize>.freeze, ["~> 0.8"])
       s.add_runtime_dependency(%q<rubyzip>.freeze, ["~> 2.3"])
       s.add_development_dependency(%q<pry>.freeze, ["~> 0.13"])
@@ -59,7 +59,7 @@ Gem::Specification.new do |s|
       s.add_development_dependency(%q<juwelier>.freeze, ["~> 2.3"])
       s.add_development_dependency(%q<yard>.freeze, ["~> 0.9"])
     else
-      s.add_dependency(%q<activesupport>.freeze, [">= 5.0", "< 7.0"])
+      s.add_dependency(%q<activesupport>.freeze, [">= 5.0", "< 8.0"])
       s.add_dependency(%q<colorize>.freeze, ["~> 0.8"])
       s.add_dependency(%q<rubyzip>.freeze, ["~> 2.3"])
       s.add_dependency(%q<pry>.freeze, ["~> 0.13"])
@@ -70,7 +70,7 @@ Gem::Specification.new do |s|
       s.add_dependency(%q<yard>.freeze, ["~> 0.9"])
     end
   else
-    s.add_dependency(%q<activesupport>.freeze, [">= 5.0", "< 7.0"])
+    s.add_dependency(%q<activesupport>.freeze, [">= 5.0", "< 8.0"])
     s.add_dependency(%q<colorize>.freeze, ["~> 0.8"])
     s.add_dependency(%q<rubyzip>.freeze, ["~> 2.3"])
     s.add_dependency(%q<pry>.freeze, ["~> 0.13"])

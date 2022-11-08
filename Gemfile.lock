@@ -135,7 +135,7 @@ PLATFORMS
   ruby
 
 DEPENDENCIES
-  activesupport (>= 5.0, < 7.0)
+  activesupport (>= 5.0, < 8.0)
   bundler (~> 2.1)
   colorize (~> 0.8)
   factory_bot (~> 5.2)
